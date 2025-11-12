@@ -1,0 +1,71 @@
+{
+  "Company||City||Affected Workers||Notice Date||LO/CL Date||NAICS||Description of Work/Industry||Notice Type||::JMS Engineered Plastics, Inc.||South Bend||49||10/29/2025||10/29/2025||326199||All Other Plastics Product Manufacturing||LO||::Freudenberg Residential Filtration Technologies, Inc.||LaPorte||173||10/6/2025||12/5/2025||31-33||Manufacturing||CL||::GT Industries, Inc.||North Vernon||95||9/29/2025||12/1/2025||336370||Motor Vehicle Metal Stamping||LO||::Raydia Food Group||Bloomington, Mishawaka, South Bend||200||9/19/2025||11/26/2025||445||Food and Beverage Retailers||CL||::Perdue Foods LLC||Washington||293||09/03/2025||11/02/2025||311615||Poultry Processing||LO||": {
+    "mapping": {
+      "Company": "plant",
+      "City": "location/address",
+      "Affected Workers": "employees",
+      "Notice Date": "notice date",
+      "LO/CL Date": "LO/CL Date",
+      "NAICS": null,
+      "Description of Work/Industry": "category",
+      "Notice Type": "notice type"
+    },
+    "rows": [
+      {
+        "plant": "JMS Engineered Plastics, Inc.",
+        "location/address": "South Bend",
+        "link": null,
+        "notice date": "10/29/2025",
+        "notice type": "LO",
+        "category": "All Other Plastics Product Manufacturing",
+        "employees": "49",
+        "LO/CL Date": "10/29/2025",
+        "size": null
+      },
+      {
+        "plant": "Freudenberg Residential Filtration Technologies, Inc.",
+        "location/address": "LaPorte",
+        "link": null,
+        "notice date": "10/6/2025",
+        "notice type": "CL",
+        "category": "Manufacturing",
+        "employees": "173",
+        "LO/CL Date": "12/5/2025",
+        "size": null
+      },
+      {
+        "plant": "GT Industries, Inc.",
+        "location/address": "North Vernon",
+        "link": null,
+        "notice date": "9/29/2025",
+        "notice type": "LO",
+        "category": "Motor Vehicle Metal Stamping",
+        "employees": "95",
+        "LO/CL Date": "12/1/2025",
+        "size": null
+      },
+      {
+        "plant": "Raydia Food Group",
+        "location/address": "Bloomington, Mishawaka, South Bend",
+        "link": null,
+        "notice date": "9/19/2025",
+        "notice type": "CL",
+        "category": "Food and Beverage Retailers",
+        "employees": "200",
+        "LO/CL Date": "11/26/2025",
+        "size": null
+      },
+      {
+        "plant": "Perdue Foods LLC",
+        "location/address": "Washington",
+        "link": null,
+        "notice date": "09/03/2025",
+        "notice type": "LO",
+        "category": "Poultry Processing",
+        "employees": "293",
+        "LO/CL Date": "11/02/2025",
+        "size": null
+      }
+    ]
+  }
+}
